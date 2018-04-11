@@ -1,0 +1,3 @@
+<a target='_blank' href='http://www.yan008.com/xlcp.html'><img  src='http://www.yan008.com/xlcp.gif' style="width:100%; height:120px"></a>
+<a target='_blank' href='http://www.yan008.com/7916.html'><img  src='http://www.yan008.com/7916.gif' style="width:100%; height:60px"></a>
+<a target='_blank' href='http://www.yan008.com/9520.html'><img  src='http://www.yan008.com/9520.gif' style="width:100%; height:60px"></a>
